@@ -1,5 +1,3 @@
-
-## Installation
 This section covers how to install the Luna registry.
 
 ## Cloning it locally
