@@ -10,6 +10,7 @@
 
  - Installation
  - Getting Started
-	 - Introduction
+	 - Installation
+         - Setup
 	 - Creating a Service
 
