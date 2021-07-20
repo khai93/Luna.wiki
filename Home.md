@@ -1,3 +1,4 @@
+
 **Luna** is a service registry and an API gateway written in Typescript with a focus on multi-language support.
 ### Features 
  - Service Discovery
@@ -8,7 +9,6 @@
 ## Guide
 
  - Installation
- - Getting Started
-	 - Installation
-     - Setup and Configuration
-	 - Creating a Service
+	 - Setup and Configuration
+ - [Getting Started](https://github.com/khai93/Luna/wiki/Getting-Started)
+	 - [Creating a Service](https://github.com/khai93/Luna/wiki/Getting-Started#creating-a-new-service)
