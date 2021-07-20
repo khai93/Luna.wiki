@@ -20,4 +20,4 @@ To send a heartbeat to the registry, send a PUT request to the instance's endpoi
     PUT /registry/v1/instances/{instanceId} 
     Content-Type: application/json
     Body: {Instance Info Here}
-An instance is considered DOWN if it's been a minute since the last heartbeat.
+An instance is considered DOWN if it's been 30 seconds since the last heartbeat.
