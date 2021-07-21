@@ -1,7 +1,6 @@
 
+Luna is a service registry and api gateway for microservices. It provides simple service discovery to clients while providing flexible options for servers. 
 
-
-**Luna** is a service registry and an API gateway written in Typescript with a focus on multi-language support.
 ### Features 
  - Service Discovery
  - Built-in Api Gateway
