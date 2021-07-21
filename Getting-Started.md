@@ -1,3 +1,4 @@
+
 This section explains the basic usage while introduces new users to Luna.
 
 ## Monitoring Luna using the built-in panel
@@ -29,3 +30,13 @@ To send a heartbeat to the registry, send a PUT request to the instance's endpoi
     Content-Type: application/json
     Body: {Instance Info Here}
 An instance is considered DOWN if it's been 30 seconds since the last heartbeat.
+
+#### Deregister an instance
+Deregistering an instance will remove that instance from the registry. You should not do this unless the instance itself will no longer be available. If you only need to bring down the instance for a bit, consider changing the status through a heartbeat as mentioned in above. 
+
+To deregister an instance, send a DELETE request to the instance's endpoint.
+
+    DELETE /registry/v1/instances/{instanceId} 
+  
+####  More Examples
+[Basic TypeScript Example](https://github.com/khai93/Luna/tree/main/examples/status) - Basic registration and sending heartbeats.
