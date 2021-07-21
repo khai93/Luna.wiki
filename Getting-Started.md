@@ -38,5 +38,5 @@ To deregister an instance, send a DELETE request to the instance's endpoint.
 
     DELETE /registry/v1/instances/{instanceId} 
   
-####  More Examples
+##  More Examples
 [Basic TypeScript Example](https://github.com/khai93/Luna/tree/main/examples/status) - Basic registration and sending heartbeats.
