@@ -18,6 +18,6 @@
 	 - Monitoring Luna using the built-in panel
 		 - Luna  basic auth protection
 	 - [Creating a Service](https://github.com/khai93/Luna/wiki/Getting-Started#creating-a-new-service)
-		 - Registering an Instance
-		 - Health checking instances
+		 - [Registering an Instance](https://github.com/khai93/Luna/wiki/Getting-Started#registering-an-instance)
+		 - [Health checking instances](https://github.com/khai93/Luna/wiki/Getting-Started#registering-an-instance)
 	 
