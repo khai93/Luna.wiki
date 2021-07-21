@@ -1,5 +1,6 @@
 
 
+
 Luna is a service registry and api gateway for microservices. It provides simple service discovery to clients while providing flexible options for servers. 
 
 ### Features 
@@ -19,6 +20,6 @@ Luna is a service registry and api gateway for microservices. It provides simple
 	 - [Creating a Service](https://github.com/khai93/Luna/wiki/Getting-Started#creating-a-new-service)
 		 - [Registering an Instance](https://github.com/khai93/Luna/wiki/Getting-Started#registering-an-instance)
 		 - [Health checking instances](https://github.com/khai93/Luna/wiki/Getting-Started#registering-an-instance)
-		 - Deregister an Instance
-		 - More Examples
+		 - [Deregister an Instance](https://github.com/khai93/Luna/wiki/Getting-Started#deregister-an-instance)
+	 - [Examples](https://github.com/khai93/Luna/wiki/Getting-Started#deregister-an-instance)
 	 
