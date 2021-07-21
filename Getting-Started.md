@@ -1,7 +1,15 @@
+This section explains the basic usage while introduces new users to Luna.
+
+## Monitoring Luna using the built-in panel
+Luna has a built-in panel at the route `/registry/v1/services/`. This panel provides information about the services and it's instances statues. The panel is protected using basic access authentication.
+#### Basic Auth Protection
+You are not **required** to have a password however you will always have a username *(default: admin)*. Which means to access any route you will either embed the auth to the url or login manually when you access it in the browser. The creditenals are configurable through ENV variables as explained [here](https://github.com/khai93/Luna/wiki/Installation#setup-and-configuration).
+
+For example, if you run a Luna registry at **localhost:4000** which is the default port. To access the panel, you would have to login to the page using the default credential *(username: admin, password: *(**BLANK**)*. Alternatively or when you are calling it from a service, you can embed the login to the URL, `admin@localhost:4000/registry/v1/services`.
 
 
 ## Creating a new Service
-Services are created when you register the first instance for that service.
+ Services are created when you register the first instance for that service.
 #### Registering an instance
 Instances have an instance id which is in the format `serviceName:domain:port`. To register an instance, send a POST request to the instance's endpoint with the instance's info. Instance's Info contents are listed [here](https://github.com/khai93/Luna/blob/b10f770e5cf04ded2f654d1a6b34016563df6700/src/common/instance/instance.ts#L24-L33).
 
