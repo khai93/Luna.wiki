@@ -2,7 +2,7 @@
 This section explains the basic usage while introduces new users to Luna.
 
 ## Monitoring Luna using the built-in panel
-Luna has a built-in panel at the route `/registry/v1/services/`. This panel provides information about the services and their instances statutes. The panel is protected using basic access authentication as are all the routes.
+Luna has a built-in panel at the route `/registry/v1/services/`. This panel provides information about the services and the status of their instances. The panel is protected using basic access authentication as are all the routes.
 #### Basic Auth Protection
 You are not **required** to have a password however you will always have a username *(default: admin)*. This means to access any route you will either embed the auth to the URL or login manually when you access it in the browser. The credentials are configurable through ENV variables as explained [here](https://github.com/khai93/Luna/wiki/Installation#setup-and-configuration).
 
