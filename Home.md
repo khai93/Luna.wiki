@@ -1,7 +1,7 @@
 
 
 
-Luna is a service registry and api gateway for microservices. It provides simple service discovery to clients while providing flexible options for servers. 
+Luna is a service registry and an API gateway for micro-services. It provides simple service discovery to clients while providing flexible options for servers.
 
 ### Features 
  - Service Discovery
