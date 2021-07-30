@@ -40,3 +40,4 @@ To deregister an instance, send a DELETE request to the instance's endpoint.
   
 ##  More Examples
 [Basic TypeScript Example](https://github.com/khai93/Luna/tree/main/examples/status) - Basic registration and sending heartbeats.
+[To-do App](https://medium.com/@nang.khai76/creating-a-micro-service-todo-app-using-luna-f2267d894e11) - Registration and Gateway
